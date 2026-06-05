@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.pdb
+*.log
+*.tmp
+*.bak
+work/
+build/
+dist/
